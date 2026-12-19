@@ -6,8 +6,7 @@ This mod is here to fulfil the role that I felt was missing from the original. I
 
 [Download the Windows x64 mod ZIP](https://github.com/ClubVixen/Class-of-09-PS-After-School-Special/releases/download/v1.0/After-School-Special-1.0-win64.zip) · [Release notes](https://github.com/ClubVixen/Class-of-09-PS-After-School-Special/releases/tag/v1.0)
 
-**Requires the Steam version of Class of '09 Puzzle Showdown, build 27531178, and BepInEx 5.4.23.6 for Windows x64.** Everything runs inside the Steam game. You don't need a development build, a second executable, or Unity.
-
+**Requires the Steam version of Class of '09 Puzzle Showdown, build 27531178, and BepInEx 5.4.23.6 for Windows.** Everything runs inside the Steam game. 
 The download is about 366 KB because the patcher uses the game files already installed by Steam. It applies the changes in memory and leaves the original game assembly on disk untouched.
 
 ## Install
@@ -26,7 +25,7 @@ The download is about 366 KB because the patcher uses the game files already ins
 
 ## Updates and removal
 
-If a Steam update changes the supported game assembly, the patcher disables itself. Check `BepInEx/LogOutput.log` for details. To update, close the game and replace the patcher DLL with a compatible version.
+If a Steam update changes the game assembly, the patcher disables itself. Check `BepInEx/LogOutput.log` for details. To update, close the game and replace the patcher DLL with the new version.
 
 To disable the mod temporarily, add `-showdown-vanilla` to Steam launch options. To uninstall, move the patcher DLL outside BepInEx. Your custom characters remain in place. Mod progress uses `showdown-plus.dat` separately from the original `savefile.dat`. Some preferences are shared.
 
