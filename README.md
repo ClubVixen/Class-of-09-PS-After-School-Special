@@ -22,6 +22,27 @@ The download is about 366 KB because the patcher uses the game files already ins
 - **Online rooms** — Host, join, or spectate. Hosts can assign CPU seats, rematch, or return to the lobby to change players. Steam and Windows development players can share a room when the version IDs at the bottom of the room browser match.
 - **Battle and Creator** — The mod creates `CustomCharacters` beside the game executable on first launch. To import a fighter, copy the entire folder, including art and audio. The finished path should look like `CustomCharacters/MyFighter/character.json`.
 - **Official Ranked** — Choose **Close for Ranked**, launch the game again through Steam, and select ranked in the original menu. The mod returns on the following launch.
+## How It Works / Is This Safe?
+
+After School Special uses the same underlying multiplayer technology as vanilla Class of '09 Puzzle Showdown, with a few additions to support public rooms, profiles, and text chat.
+
+### Privacy & Security
+
+- **IP Privacy** — All multiplayer traffic is routed through Unity Relay. Players never need to connect directly to one another, meaning your IP address isn't exposed to other players through the game.
+- **No File Sharing** — Joining someone's room does not download custom characters, assets, or executable files from their computer. Custom characters remain local and are restricted to offline play.
+- **Text Chat** — Chat messages are sanitized, length-limited, and displayed as plain text to prevent unwanted formatting and markup.
+- **Version Checking** — Players must be running compatible versions of the mod to play together.
+
+While one player still acts as the host, connections are handled through Unity's relay servers. There's no need to port forward or share your IP address.
+
+### Servers & Player Capacity
+
+Multiplayer currently runs on Unity Relay's free tier, which supports an average of 50 concurrent players per month, subject to bandwidth allowances.
+
+The public server browser is hosted separately using Cloudflare's free tier, allowing players to discover and join available rooms.
+
+If, for whatever reason, more than 50 people decide they want to play at the same time consistently, I'll look into expanding it.
+
 
 ## Updates and removal
 
