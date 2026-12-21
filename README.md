@@ -19,7 +19,7 @@ The download is about 366 KB because the patcher uses the game files already ins
 
 ## Playing
 
-- **Online rooms** — Host, join, or spectate. Hosts can assign CPU seats, rematch, or return to the lobby to change players. Steam and Windows development players can share a room when the version IDs at the bottom of the room browser match.
+- **Online rooms** — Host, join, or spectate. Hosts can assign CPU seats, rematch, or return to the lobby to change players.
 - **Battle and Creator** — The mod creates `CustomCharacters` beside the game executable on first launch. To import a fighter, copy the entire folder, including art and audio. The finished path should look like `CustomCharacters/MyFighter/character.json`.
 - **Official Ranked** — Choose **Close for Ranked**, launch the game again through Steam, and select ranked in the original menu. The mod returns on the following launch.
 ## How It Works / Is This Safe?
