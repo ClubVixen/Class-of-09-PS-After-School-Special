@@ -56,3 +56,13 @@ To disable the mod temporarily, add `-showdown-vanilla` to Steam launch options.
 | --- | --- |
 | After-School-Special-1.0-win64.zip | `3CED0420C9203931BC6A3CCBD6F23F9CB36D2E289E727BFB5C57FD3550293480` |
 | ShowdownPlus.dll | `971597499A057C5CF69F7BE140BDBD4B3345D941A7FF7F4789280AC6D8263D58` |
+
+## License
+
+After School Special is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).
+
+### Disclaimer
+
+After School Special is an unofficial, community-developed modification for Class of '09 Puzzle Showdown. It is not affiliated with or endorsed by the original developers or publishers.
+
+All original game content and third-party intellectual property belong to their respective owners. This license applies only to material the contributors have the authority to license.
